@@ -479,6 +479,8 @@ def _process_file_block_mask(args):
     shape = starfield_wcs.array_shape
 
     image_holder = processor.load_image(fname)
+    if image_holder is None:
+        return None, None
     image_holder = processor.preprocess_image(image_holder)
 
     image_strips = masker.identify_strips(shape, starfield_wcs, image_holder)
