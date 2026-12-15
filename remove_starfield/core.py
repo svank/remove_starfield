@@ -399,6 +399,8 @@ def _process_file(args):
     shape = starfield_wcs.array_shape
 
     image_holder = processor.load_image(fname)
+    if image_holder is None:
+        return None, None
 
     # Identify where this image will fall in the whole-sky map
     edges_x, edges_y = utils.points_along_edge(shape, trim=[.1, .1, .1, .1],
