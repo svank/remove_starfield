@@ -7,4 +7,4 @@ from . import star_tools
 
 from .core import build_starfield_estimate, BlockMasker
 
-__version__ = "0.1.2"
+__version__ = "0.1.3"
